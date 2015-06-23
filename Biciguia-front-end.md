@@ -74,9 +74,11 @@ O front-end do projeto biciguia é composto por 4 frentes principais:
  - Simular chamadas de funções conhecidas e analisar seu resultado
  - Através da análise, julgar se o comportamento está correto ou não
 
+### Licença  
+ O projeto é Open Source e opera sob a licença Mozilla Public License Version 2.0. Mais informações sobre a licença podem ser obtidas [aqui](https://github.com/biciguia/biciguia-frontend/blob/master/LICENSE).
+
 ### ToWrite:
 - CodeClimate
 - Waffle.io
 - GitHub Issues
 - Travis
-- Licença
