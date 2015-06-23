@@ -11,6 +11,7 @@
  - Documentação: português
 - Separação entre código de interface (ui) e código de funcionamento interno (lib)
  - Exemplo: ui_weather.js e lib_weather.js
+- Gerenciamento de atividades: GitHub Issues
 
 ### Visão Geral
 O front-end do projeto biciguia é composto por 4 frentes principais:
@@ -74,11 +75,12 @@ O front-end do projeto biciguia é composto por 4 frentes principais:
  - Simular chamadas de funções conhecidas e analisar seu resultado
  - Através da análise, julgar se o comportamento está correto ou não
 
+### GitHub Issues e Waffle.io  
+ O gerenciamento das atividades pertinentes ao projeto é, atualmente, feito através das issues do GitHub. Através delas, criamos as histórias, registramos seus pesos, prioridades e motivações, além de podermos gerenciar seu estado (aberta, fechada) e criar conversas e discussões específicas em cada issue. Para expandir as possibilidades dentro do modelo de desenvolvimento ágil, usamos o Waffle.io, uma ferramenta que cria uma solução interativa de gerenciamento de projetos em cima das issues do GitHub, mantendo um painel digital semelhante a um Kanban. 
+
 ### Licença  
  O projeto é Open Source e opera sob a licença Mozilla Public License Version 2.0. Mais informações sobre a licença podem ser obtidas [aqui](https://github.com/biciguia/biciguia-frontend/blob/master/LICENSE).
 
 ### ToWrite:
 - CodeClimate
-- Waffle.io
-- GitHub Issues
 - Travis
