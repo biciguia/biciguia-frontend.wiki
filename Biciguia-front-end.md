@@ -35,21 +35,48 @@ O front-end do projeto biciguia é composto por 4 frentes principais:
  - Usar o endereço captado para montar uma chamada para a API do GeoCoder
  - Realizar a chamada, analisar o retorno e extrair as coordenadas do endereço
 
+### Dados do GeoCoder
+- Arquivos relacionados:
+ - libs/ui_nominatim.js
+ - libs/lib_nominatim.js
+- Procedimentos envolvidos:
+ - Captar o endereço digitado pelo usuário
+ - Usar o endereço captado para montar uma chamada para a API do GeoCoder
+ - Realizar a chamada, analisar o retorno e extrair as coordenadas do endereço
+
 ### Dados do Roteador
 - Arquivos relacionados:
- - lib_routes.js
+ - libs/ui_route.js
+ - libs/lib_route.js
 - Procedimentos envolvidos:
  - Captar as coordenadas de origem e destino retornadas pelo GeoCoder
  - Usar as coordenadas para montar uma chamada para a API do roteador
  - Realizar a chamada, analisar o retorno e extrair os dados da rota gerada
 
 ### Interação com o Mapa
+- Arquivos relacionados:
+ - libs/lib_map.js
+- Procedimentos envolvidos:
+ - Permitir a definição de pontos de origem e destino no mapa através de um menu de contexto
+ - Criar e posicionar pinos marcadores de endereço (markers)
+ - Desenhar e gerenciar segmentos de reta que, juntos, representa a rota
 
 ### Testes de Unidade
+- Arquivos relacionados:
+ - tests/tests_index.html
+ - tests/tests_address.js
+ - tests/tests_map.js
+ - tests/tests_misc.js
+ - tests/tests_nominatim.js
+ - tests/tests_route.js
+ - tests/tests_weather.js
+- Procedimentos envolvidos:
+ - Simular chamadas de funções conhecidas e analisar seu resultado
+ - Através da análise, julgar se o comportamento está correto ou não
 
 ### ToWrite:
 - CodeClimate
 - Waffle.io
 - GitHub Issues
 - Travis
-- License
+- Licença
