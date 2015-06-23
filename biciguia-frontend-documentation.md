@@ -1,4 +1,4 @@
-# Biciguia front-end
+# biciguia front-end
 
 ### Convenções:
 - Identação: 2 linhas
