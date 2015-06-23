@@ -18,13 +18,13 @@ O front-end do projeto biciguia é composto por 4 frentes principais:
  Como o Roteador trabalha com coordenadas de latitude e longitude, é preciso fazer a conversão de endereço para que os usuários possam fazer as requisições através de endereços textuais. O GeoCoder, responsável por essa tradução, recebe um texto que representa um trecho de endereço e retorna uma lista de endereços completos com os pontos de latitude e longitude associados.
 
 - Dados do Roteador: [GraphHopper](https://graphhopper.com/)  
- O Roteador cria a rota (completar).
+ O Roteador recebe dados de latitude e longitude de dois pontos no mapa (origem e destino) e retorna uma rota, que vai da origem até o destino e é representada por vários trechos de rota (posteriormente desenhados no mapa através do Leaflet), cada um contando com coordenadas, instruções textuais, distância, estimativa de tempo, altitude, entre outras informações que possam ser relevantes.
 
 - Interação com o Mapa: [Leaflet](http://leafletjs.com/)  
- O Mapa mostra os dados.
+ O Mapa é o coração do projeto, uma vez que traz a representação visual de todos os resultados apresentados pelo sistema e ainda permite uma interação mais dinâmica para o usuário, servindo como alternativa ao método textual de entrada dos dados. Para garantir todas essas possibilidades de implementações, estamos usando a biblioteca Leaflet, que encapsula as funções de manipulação de mapas usadas desde a renderização em si até a implementação das funcionalidades mais específicas, como  a definição de endereços com o click do mouse e a inclusão dos pinos, usados para marcador endereços, segmentos de reta, desenhados para mostrar a rota no mapa).
 
-- Testes de Unidade: [SinonJS](http://sinonjs.org/)  
- Os testes garantem o funcionamento.
+- Testes de Unidade: [QUnit](https://qunitjs.com/) e [SinonJS](http://sinonjs.org/)  
+ Os testes de unidade ajudam a garantir o funcionamento de todas as funções do projeto, tornando fácil a localização de erros e a identificação de mudanças que possam ter causado um eventual comportamento indesejado no sistema. O número de ferramentas de criação de testes para JavaScript disponíveis atualmente é bem limitado, mas o projeto QUnit, até o momento, supriu eficientemente as necessidades do time com relação a testes de unidade. Para complementar o funcionamento do QUnit, dando suporte a mocks, utilizamos outra biblioteca chamada SinonJS.  
 
 ### Dados do GeoCoder
 - Arquivos relacionados:
